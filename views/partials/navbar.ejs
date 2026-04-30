@@ -1,0 +1,16 @@
+<nav class="navbar">
+  <a class="brand" href="/furniture">Furniture App</a>
+  <div class="nav-links">
+    <a href="/furniture">Home</a>
+    <a href="/furniture/new">Add Furniture</a>
+    <% if (currentUser) { %>
+      <span><%= currentUser.username %></span>
+      <form action="/logout" method="POST" style="display:inline;">
+        <button type="submit">Logout</button>
+      </form>
+    <% } else { %>
+      <a href="/login">Login</a>
+      <a href="/register">Register</a>
+    <% } %>
+  </div>
+</nav>
